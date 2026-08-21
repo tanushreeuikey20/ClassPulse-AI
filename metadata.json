@@ -1,0 +1,6 @@
+{
+  "name": "ClassPulse AI",
+  "description": "Smart college classroom condition monitoring, AI complaint analysis, energy management, and administration system.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
